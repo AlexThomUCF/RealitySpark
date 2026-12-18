@@ -115,20 +115,20 @@ public class Player : MonoBehaviour
             {
                 verticalVelocity = jumpHeight;
                 animator.SetTrigger("Jump");
-                Debug.Log("Player Jumped");
+               // Debug.Log("Player Jumped");
             }
 
         }
 
         if (GetIsGrounded())
         {
-            Debug.Log("I'm touching the ground");
+            //Debug.Log("I'm touching the ground");
             animator.SetTrigger("Land");
 
         }
         else if (!GetIsGrounded() && verticalVelocity < 0)
         {
-            Debug.Log("Not on ground");
+           // Debug.Log("Not on ground");
             animator.SetBool("isFalling",GetIsGrounded());
         }
         verticalVelocity += gravity * Time.deltaTime;
