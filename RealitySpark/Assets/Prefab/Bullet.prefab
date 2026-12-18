@@ -448,3 +448,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c966bda583ecfcd48a533f7ff30b1ee8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  rb: {fileID: 2497336838174967492}
+  targetTransform: {fileID: 0}
+  cubeStates: {fileID: 0}

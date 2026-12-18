@@ -11,6 +11,8 @@ public class TestShooting : MonoBehaviour
     [SerializeField] private Transform targetPosition;
     [SerializeField] private float bulletCurveSpeed;
 
+    public CubeState cubeStates;
+
 
     private InputAction shootAction;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -40,10 +42,14 @@ public class TestShooting : MonoBehaviour
         
     }
 
+    
+
 
 
     private void Hound()
     {
+        cubeStates.triggerStates = CubeState.TriggerStates.Hound;
+
         for (int i = 0; i < firePoints.Length; i++)
         {
             GameObject newBullet = Instantiate(bulletPrefab, firePoints[i].position, firePoints[i].rotation);
@@ -54,6 +60,7 @@ public class TestShooting : MonoBehaviour
             float time = changeInPosition.magnitude / bulletCurveSpeed;
             rb.angularVelocity = changeInPosition / Mathf.Max(time, Time.fixedDeltaTime);
             Debug.Log(rb);
+
         }
     }
 

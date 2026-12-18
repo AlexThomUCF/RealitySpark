@@ -725,6 +725,7 @@ GameObject:
   - component: {fileID: 522232659}
   - component: {fileID: 522232658}
   - component: {fileID: 522232662}
+  - component: {fileID: 522232663}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Asteroid
@@ -850,6 +851,20 @@ MonoBehaviour:
   bulletPrefab: {fileID: 6615976208746534343, guid: b91e6e2941e0dfd40b2ebad514a529e0, type: 3}
   targetPosition: {fileID: 1423706949}
   bulletCurveSpeed: 900
+  cubeStates: {fileID: 522232663}
+--- !u!114 &522232663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 522232657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8df7c08e29adaa04bac2e07de46a2c48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CubeState
+  triggerStates: 0
 --- !u!1 &534455521
 GameObject:
   m_ObjectHideFlags: 0
@@ -1538,7 +1553,7 @@ GameObject:
   - component: {fileID: 1423706946}
   m_Layer: 0
   m_Name: BawkiTestDummy
-  m_TagString: Untagged
+  m_TagString: Dummy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
